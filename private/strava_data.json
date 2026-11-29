@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T22:20:16Z",
+  "fetched_at": "2026-11-29T22:25:17Z",
   "athlete_id": 197020850,
   "activities_by_date": {
     "2026-07-04": [
@@ -1144,6 +1144,38 @@
         "elev_ft": 112,
         "strava_id": 21132383417,
         "map_polyline": "srutD~s}dQ\\@HEBGCgB@cALuATaBL_@^aA`@eBFmACOCk@QcBIaABGNG\\Cj@BvCArAYjAe@|@Sj@GzDGp@?nBAN@pC?t@EHELQ@YGyA@wBG}H@wDAmCE}@@_AC{C@_AEw@?_ECgABgAEyAB}AC{@Ic@Q[_@g@]k@GSKk@EkA@}@E_EBw@Cq@AoB@i@@eCAk@CKEDAHDfB?rDFfGA`BDtBHh@JZb@n@PPNZNf@D`@BbGBl@?lFDdDAl@@xADv@Cf@D`DA^@\\?dGFlBET?l@Dp@Av@Bl@?bACHOL{ADW?a@Ec@Bk@CU?EBOCODg@Cs@@q@A{@Bk@CsAHUAQDuAn@iAZs@DgBCm@F[@SFIHANXbCHfAAx@K~@[dAMZCT]hAO~@It@GxA@p@Az@EVIDGCCQD{@"
+      }
+    ],
+    "2026-11-28": [
+      {
+        "emoji": "\ud83d\udeb4",
+        "sport": "Ride",
+        "name": "Afternoon Ride",
+        "detail": "28m \u00b7 \u2764\ufe0f 91 bpm",
+        "dist_mi": 0,
+        "duration_sec": 1691,
+        "pace": null,
+        "hr_avg": 91,
+        "hr_max": 133,
+        "elev_ft": 0,
+        "strava_id": 21159598872,
+        "map_polyline": ""
+      }
+    ],
+    "2026-11-29": [
+      {
+        "emoji": "\ud83c\udfc3",
+        "sport": "Run",
+        "name": "Afternoon Run",
+        "detail": "1.25 mi \u00b7 13m \u00b7 @ 10:55/mi \u00b7 \u2764\ufe0f 145 bpm \u00b7 \u2191 33ft \u00b7 cadence 177 spm",
+        "dist_mi": 1.25,
+        "duration_sec": 817,
+        "pace": "10:55/mi",
+        "hr_avg": 145,
+        "hr_max": 174,
+        "elev_ft": 33,
+        "strava_id": 21169995988,
+        "map_polyline": "cqovDtvjeQMAoAVeBXULOBQCi@JgANSLGA{@NMFAF?ZB^Co@BIr@a@zAUn@SF?PFLCh@IRKh@GJElB_@IBYL_BZi@DwCh@{BXQHCH?HH^VhBN`BFd@Tx@P^DXHNDBLAZOxA?LHTp@^d@RzA?`@DJJn@?NCVDbAAHGDHMVPPBpACl@Ih@[NMVKx@m@TKvByAH@\\f@TV^RPD`@Bf@CZGt@YJKZUJI?IGO?a@GQm@k@w@a@CK@I~@oB@MCI_@c@"
       }
     ]
   }
