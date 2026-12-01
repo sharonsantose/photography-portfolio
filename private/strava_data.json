@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T22:25:17Z",
+  "fetched_at": "2026-12-01T06:22:03Z",
   "athlete_id": 197020850,
   "activities_by_date": {
     "2026-07-04": [
@@ -1176,6 +1176,22 @@
         "elev_ft": 33,
         "strava_id": 21169995988,
         "map_polyline": "cqovDtvjeQMAoAVeBXULOBQCi@JgANSLGA{@NMFAF?ZB^Co@BIr@a@zAUn@SF?PFLCh@IRKh@GJElB_@IBYL_BZi@DwCh@{BXQHCH?HH^VhBN`BFd@Tx@P^DXHNDBLAZOxA?LHTp@^d@RzA?`@DJJn@?NCVDbAAHGDHMVPPBpACl@Ih@[NMVKx@m@TKvByAH@\\f@TV^RPD`@Bf@CZGt@YJKZUJI?IGO?a@GQm@k@w@a@CK@I~@oB@MCI_@c@"
+      }
+    ],
+    "2026-11-30": [
+      {
+        "emoji": "\ud83c\udfc3",
+        "sport": "Run",
+        "name": "Afternoon Run",
+        "detail": "2.50 mi \u00b7 29m \u00b7 @ 11:57/mi \u00b7 \u2764\ufe0f 153 bpm \u00b7 cadence 165 spm",
+        "dist_mi": 2.5,
+        "duration_sec": 1796,
+        "pace": "11:57/mi",
+        "hr_avg": 153,
+        "hr_max": 169,
+        "elev_ft": 0,
+        "strava_id": 21181617745,
+        "map_polyline": ""
       }
     ]
   }
