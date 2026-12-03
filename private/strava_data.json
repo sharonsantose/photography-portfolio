@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T13:27:28Z",
+  "fetched_at": "2026-12-03T17:43:53Z",
   "athlete_id": 197020850,
   "activities_by_date": {
     "2026-07-04": [
@@ -1207,6 +1207,22 @@
         "hr_max": 172,
         "elev_ft": 0,
         "strava_id": 21193970081,
+        "map_polyline": ""
+      }
+    ],
+    "2026-12-02": [
+      {
+        "emoji": "\ud83c\udfc3",
+        "sport": "Run",
+        "name": "Evening Run",
+        "detail": "1.00 mi \u00b7 12m \u00b7 @ 12:05/mi \u00b7 \u2764\ufe0f 152 bpm \u00b7 cadence 166 spm",
+        "dist_mi": 1.0,
+        "duration_sec": 725,
+        "pace": "12:05/mi",
+        "hr_avg": 152,
+        "hr_max": 170,
+        "elev_ft": 0,
+        "strava_id": 21209593793,
         "map_polyline": ""
       }
     ]
