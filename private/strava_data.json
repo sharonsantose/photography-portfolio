@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T17:43:53Z",
+  "fetched_at": "2026-12-04T22:57:02Z",
   "athlete_id": 197020850,
   "activities_by_date": {
     "2026-07-04": [
@@ -1223,6 +1223,22 @@
         "hr_max": 170,
         "elev_ft": 0,
         "strava_id": 21209593793,
+        "map_polyline": ""
+      }
+    ],
+    "2026-12-03": [
+      {
+        "emoji": "\ud83c\udfc3",
+        "sport": "Run",
+        "name": "Afternoon Run",
+        "detail": "3.50 mi \u00b7 42m \u00b7 @ 12:05/mi \u00b7 \u2764\ufe0f 150 bpm \u00b7 cadence 166 spm",
+        "dist_mi": 3.5,
+        "duration_sec": 2538,
+        "pace": "12:05/mi",
+        "hr_avg": 150,
+        "hr_max": 177,
+        "elev_ft": 0,
+        "strava_id": 21221091914,
         "map_polyline": ""
       }
     ]
