@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-03T17:59:31Z",
-  "today": "2026-12-03",
+  "fetched_at": "2026-12-04T03:58:14Z",
+  "today": "2026-12-04",
   "stats": {
-    "steps": 2248,
-    "step_goal": 15000,
-    "resting_hr": 48,
-    "active_calories": 49.0,
-    "sleep_hours": 9.7,
-    "sleep_score": 86
+    "steps": null,
+    "step_goal": null,
+    "resting_hr": null,
+    "active_calories": null,
+    "sleep_hours": 7.5,
+    "sleep_score": 85
   },
   "steps_history": {
     "2026-06-28": {
@@ -643,7 +643,7 @@
       "goal": 15000
     },
     "2026-12-03": {
-      "steps": 2248,
+      "steps": 13929,
       "goal": 15000
     }
   },
@@ -1229,7 +1229,7 @@
       "hours": 9.6
     },
     "2026-11-21": {
-      "score": 85,
+      "score": 86,
       "hours": 7.5
     },
     "2026-11-22": {
@@ -1279,6 +1279,10 @@
     "2026-12-03": {
       "score": 86,
       "hours": 9.7
+    },
+    "2026-12-04": {
+      "score": 80,
+      "hours": 7.5
     }
   },
   "activities_by_date": {
@@ -1980,6 +1984,15 @@
         "distance_mi": 1.0,
         "duration_min": 12.1,
         "calories": 126.0
+      }
+    ],
+    "2026-12-03": [
+      {
+        "name": "Treadmill Running",
+        "type": "treadmill_running",
+        "distance_mi": 3.5,
+        "duration_min": 42.3,
+        "calories": 456.0
       }
     ]
   }
