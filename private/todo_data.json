@@ -763,6 +763,10 @@
       "garmin_steps": false,
       "garmin_calories": true,
       "strava": true
+    },
+    "2026-12-04": {
+      "garmin_steps": false,
+      "garmin_calories": false
     }
   },
   "commute": {},
