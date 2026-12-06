@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T22:33:28Z",
+  "fetched_at": "2026-12-06T22:35:16Z",
   "athlete_id": 197020850,
   "activities_by_date": {
     "2026-07-04": [
@@ -1239,6 +1239,22 @@
         "hr_max": 177,
         "elev_ft": 0,
         "strava_id": 21221091914,
+        "map_polyline": ""
+      }
+    ],
+    "2026-12-05": [
+      {
+        "emoji": "\ud83c\udfca",
+        "sport": "Swim",
+        "name": "Afternoon Swim",
+        "detail": "0.85 mi \u00b7 35m \u00b7 \u2764\ufe0f 123 bpm",
+        "dist_mi": 0.85,
+        "duration_sec": 2144,
+        "pace": null,
+        "hr_avg": 123,
+        "hr_max": 154,
+        "elev_ft": 0,
+        "strava_id": 21244163913,
         "map_polyline": ""
       }
     ]
