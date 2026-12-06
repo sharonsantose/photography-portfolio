@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-05T22:39:48Z",
-  "today": "2026-12-05",
+  "fetched_at": "2026-12-06T11:30:21Z",
+  "today": "2026-12-06",
   "stats": {
-    "steps": 16,
+    "steps": null,
     "step_goal": 15000,
-    "resting_hr": null,
+    "resting_hr": 52,
     "active_calories": 0.0,
     "sleep_hours": 7.5,
     "sleep_score": 85
@@ -651,7 +651,11 @@
       "goal": 15000
     },
     "2026-12-05": {
-      "steps": 16,
+      "steps": 4343,
+      "goal": 15000
+    },
+    "2026-12-06": {
+      "steps": null,
       "goal": 15000
     }
   },
@@ -1237,7 +1241,7 @@
       "hours": 9.6
     },
     "2026-11-21": {
-      "score": 80,
+      "score": 81,
       "hours": 7.5
     },
     "2026-11-22": {
@@ -1293,6 +1297,10 @@
       "hours": 7.8
     },
     "2026-12-05": {
+      "score": 81,
+      "hours": 7.5
+    },
+    "2026-12-06": {
       "score": 80,
       "hours": 7.5
     }
@@ -2005,6 +2013,15 @@
         "distance_mi": 3.5,
         "duration_min": 42.3,
         "calories": 456.0
+      }
+    ],
+    "2026-12-05": [
+      {
+        "name": "Pool Swim",
+        "type": "lap_swimming",
+        "distance_mi": 0.85,
+        "duration_min": 36.9,
+        "calories": 292.0
       }
     ]
   }

@@ -770,6 +770,11 @@
     },
     "2026-12-05": {
       "garmin_steps": false,
+      "garmin_calories": false,
+      "strava": true
+    },
+    "2026-12-06": {
+      "garmin_steps": false,
       "garmin_calories": false
     }
   },
