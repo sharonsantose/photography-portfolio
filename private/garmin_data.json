@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-06T22:43:37Z",
-  "today": "2026-12-06",
+  "fetched_at": "2026-12-07T12:49:25Z",
+  "today": "2026-12-07",
   "stats": {
-    "steps": 2164,
+    "steps": 15,
     "step_goal": 15000,
-    "resting_hr": 49,
-    "active_calories": 34.0,
-    "sleep_hours": 6.7,
-    "sleep_score": 77
+    "resting_hr": 52,
+    "active_calories": 0.0,
+    "sleep_hours": 7.5,
+    "sleep_score": 85
   },
   "steps_history": {
     "2026-06-28": {
@@ -655,7 +655,11 @@
       "goal": 15000
     },
     "2026-12-06": {
-      "steps": 2164,
+      "steps": 13989,
+      "goal": 15000
+    },
+    "2026-12-07": {
+      "steps": 15,
       "goal": 15000
     }
   },
@@ -1241,7 +1245,7 @@
       "hours": 9.6
     },
     "2026-11-21": {
-      "score": 81,
+      "score": 82,
       "hours": 7.5
     },
     "2026-11-22": {
@@ -1297,12 +1301,16 @@
       "hours": 7.8
     },
     "2026-12-05": {
-      "score": 81,
+      "score": 82,
       "hours": 7.5
     },
     "2026-12-06": {
       "score": 77,
       "hours": 6.7
+    },
+    "2026-12-07": {
+      "score": 80,
+      "hours": 7.5
     }
   },
   "activities_by_date": {
@@ -2022,6 +2030,15 @@
         "distance_mi": 0.85,
         "duration_min": 36.9,
         "calories": 292.0
+      }
+    ],
+    "2026-12-06": [
+      {
+        "name": "Snoqualmie Hiking",
+        "type": "hiking",
+        "distance_mi": 1.62,
+        "duration_min": 45.8,
+        "calories": 185.0
       }
     ]
   }
