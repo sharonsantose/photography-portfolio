@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T22:35:16Z",
+  "fetched_at": "2026-12-08T04:45:21Z",
   "athlete_id": 197020850,
   "activities_by_date": {
     "2026-07-04": [
@@ -1255,6 +1255,80 @@
         "hr_max": 154,
         "elev_ft": 0,
         "strava_id": 21244163913,
+        "map_polyline": ""
+      }
+    ],
+    "2026-12-06": [
+      {
+        "emoji": "\ud83c\udf32",
+        "sport": "Hike",
+        "name": "Afternoon Hike",
+        "detail": "1.62 mi \u00b7 42m \u00b7 @ 26:18/mi \u00b7 \u2764\ufe0f 101 bpm \u00b7 \u2191 456ft",
+        "dist_mi": 1.62,
+        "duration_sec": 2562,
+        "pace": "26:18/mi",
+        "hr_avg": 101,
+        "hr_max": 146,
+        "elev_ft": 456,
+        "strava_id": 21255363874,
+        "map_polyline": "}}daHrpsfVI^Od@KDEu@EQGIKCIUB[AUKi@CKKOQm@EEOCYl@GFGAIKOe@GGGAEHIBUBGEe@m@MEMDGFOd@_@DGJCXD^HNr@jCXn@^hAJn@NX\\zAL^PbAOf@EX@NDFPDJCd@LPAPBHL^KNBFPTT@E@??DHLXHLPn@L^KXCNIT]CCU^WTa@Ds@IOOEGY?KGSYIWII[BUG_@CSG]E_@CS@Qw@EAEEI]CARj@HC_@z@YV?DDNf@FLFL@RLTXPHHFNBFPCFA?GF?ABC@HHg@WGMQUG]WYGYOSAKE^c@HAJFV?FEJYHg@@Y?[CQ[cAKm@]}@Ms@]w@Mq@OYEWO]Q{@Qc@AQ@SDI^GFIJ_@FCHGJAH@JHFNFTFFL?TGFGP?DF@PFNBABDFBHA@EJIDYLCFBHLD^P\\Jl@@|@XPHHB~@@DFBH_@N[XkARc@HKLLRAB@@LKh@DNHFFBPANf@Xk@BGAU@AJ@C@CEDY\\o@BMJKACDMRKJCXUDBHKBS"
+      }
+    ],
+    "2026-12-07": [
+      {
+        "emoji": "\ud83c\udfc3",
+        "sport": "Run",
+        "name": "Afternoon Run",
+        "detail": "0.35 mi \u00b7 4m \u00b7 @ 12:17/mi \u00b7 \u2764\ufe0f 126 bpm \u00b7 cadence 163 spm",
+        "dist_mi": 0.35,
+        "duration_sec": 257,
+        "pace": "12:17/mi",
+        "hr_avg": 126,
+        "hr_max": 145,
+        "elev_ft": 0,
+        "strava_id": 21267607463,
+        "map_polyline": ""
+      },
+      {
+        "emoji": "\ud83e\uddd7",
+        "sport": "StairStepper",
+        "name": "Afternoon Stair-Stepper",
+        "detail": "30m \u00b7 \u2764\ufe0f 151 bpm",
+        "dist_mi": 0,
+        "duration_sec": 1811,
+        "pace": null,
+        "hr_avg": 151,
+        "hr_max": 163,
+        "elev_ft": 0,
+        "strava_id": 21267824961,
+        "map_polyline": ""
+      },
+      {
+        "emoji": "\ud83c\udfcb",
+        "sport": "WeightTraining",
+        "name": "upper a monday",
+        "detail": "12m",
+        "dist_mi": 0,
+        "duration_sec": 771,
+        "pace": null,
+        "hr_avg": null,
+        "hr_max": null,
+        "elev_ft": 0,
+        "strava_id": 21267911562,
+        "map_polyline": ""
+      },
+      {
+        "emoji": "\ud83c\udfc3",
+        "sport": "Run",
+        "name": "Afternoon Run",
+        "detail": "1.00 mi \u00b7 11m \u00b7 @ 11:44/mi \u00b7 \u2764\ufe0f 157 bpm \u00b7 cadence 165 spm",
+        "dist_mi": 1.0,
+        "duration_sec": 707,
+        "pace": "11:44/mi",
+        "hr_avg": 157,
+        "hr_max": 169,
+        "elev_ft": 0,
+        "strava_id": 21267995251,
         "map_polyline": ""
       }
     ]
