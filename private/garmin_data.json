@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-07T12:49:25Z",
-  "today": "2026-12-07",
+  "fetched_at": "2026-12-08T04:54:59Z",
+  "today": "2026-12-08",
   "stats": {
-    "steps": 15,
-    "step_goal": 15000,
-    "resting_hr": 52,
-    "active_calories": 0.0,
+    "steps": null,
+    "step_goal": null,
+    "resting_hr": null,
+    "active_calories": null,
     "sleep_hours": 7.5,
     "sleep_score": 85
   },
@@ -659,7 +659,7 @@
       "goal": 15000
     },
     "2026-12-07": {
-      "steps": 15,
+      "steps": 7207,
       "goal": 15000
     }
   },
@@ -1245,7 +1245,7 @@
       "hours": 9.6
     },
     "2026-11-21": {
-      "score": 82,
+      "score": 83,
       "hours": 7.5
     },
     "2026-11-22": {
@@ -1301,7 +1301,7 @@
       "hours": 7.8
     },
     "2026-12-05": {
-      "score": 82,
+      "score": 83,
       "hours": 7.5
     },
     "2026-12-06": {
@@ -1309,6 +1309,10 @@
       "hours": 6.7
     },
     "2026-12-07": {
+      "score": 88,
+      "hours": 9.2
+    },
+    "2026-12-08": {
       "score": 80,
       "hours": 7.5
     }
@@ -2039,6 +2043,29 @@
         "distance_mi": 1.62,
         "duration_min": 45.8,
         "calories": 185.0
+      }
+    ],
+    "2026-12-07": [
+      {
+        "name": "Treadmill Running",
+        "type": "treadmill_running",
+        "distance_mi": 1.0,
+        "duration_min": 11.8,
+        "calories": 130.0
+      },
+      {
+        "name": "Stair Stepper",
+        "type": "stair_climbing",
+        "distance_mi": 0.0,
+        "duration_min": 30.2,
+        "calories": 304.0
+      },
+      {
+        "name": "Treadmill Running",
+        "type": "treadmill_running",
+        "distance_mi": 0.35,
+        "duration_min": 4.3,
+        "calories": 34.0
       }
     ]
   }
