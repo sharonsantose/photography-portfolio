@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-14T06:17:19Z",
+  "fetched_at": "2026-12-14T18:42:05Z",
   "today": "2026-12-14",
   "stats": {
-    "steps": null,
-    "step_goal": null,
-    "resting_hr": null,
-    "active_calories": null,
-    "sleep_hours": 7.5,
-    "sleep_score": 85
+    "steps": 11204,
+    "step_goal": 15000,
+    "resting_hr": 51,
+    "active_calories": 621.0,
+    "sleep_hours": 7.2,
+    "sleep_score": 80
   },
   "steps_history": {
     "2026-06-28": {
@@ -683,7 +683,11 @@
       "goal": 15000
     },
     "2026-12-13": {
-      "steps": 21476,
+      "steps": 21575,
+      "goal": 15000
+    },
+    "2026-12-14": {
+      "steps": 11204,
       "goal": 15000
     }
   },
@@ -1362,7 +1366,7 @@
     },
     "2026-12-14": {
       "score": 80,
-      "hours": 7.5
+      "hours": 7.2
     }
   },
   "activities_by_date": {
@@ -2132,6 +2136,15 @@
         "distance_mi": 1.03,
         "duration_min": 12.4,
         "calories": 132.0
+      }
+    ],
+    "2026-12-14": [
+      {
+        "name": "New York Running",
+        "type": "running",
+        "distance_mi": 3.2,
+        "duration_min": 34.7,
+        "calories": 384.0
       }
     ]
   }

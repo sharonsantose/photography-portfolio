@@ -808,6 +808,11 @@
     "2026-12-13": {
       "garmin_steps": true,
       "garmin_calories": true
+    },
+    "2026-12-14": {
+      "strava": true,
+      "garmin_steps": false,
+      "garmin_calories": true
     }
   },
   "commute": {},
