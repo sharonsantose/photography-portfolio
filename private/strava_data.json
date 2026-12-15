@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T06:00:18Z",
+  "fetched_at": "2026-12-15T12:24:55Z",
   "athlete_id": 197020850,
   "activities_by_date": {
     "2026-07-04": [
@@ -1362,6 +1362,22 @@
         "elev_ft": 0,
         "strava_id": 21304068378,
         "map_polyline": ""
+      }
+    ],
+    "2026-12-14": [
+      {
+        "emoji": "\ud83c\udfc3",
+        "sport": "Run",
+        "name": "Morning Run",
+        "detail": "3.20 mi \u00b7 34m \u00b7 @ 10:51/mi \u00b7 \u2764\ufe0f 153 bpm \u00b7 \u2191 92ft \u00b7 cadence 177 spm",
+        "dist_mi": 3.2,
+        "duration_sec": 2085,
+        "pace": "10:51/mi",
+        "hr_avg": 153,
+        "hr_max": 170,
+        "elev_ft": 92,
+        "strava_id": 21342453577,
+        "map_polyline": "qn|wF`|obMECAId@]JQf@oAd@s@Zs@\\kAXw@T}@LcCHe@KU]Se@a@g@Y_@[c@YEIEQ@a@`@qAf@kA^wAJWF_@\\eABSFG\\SPe@@Ck@WIKFIHe@HMP_ANM`@MTSj@SLKV]N[FGVKTWJ[@_@DIDAB?FD\\d@~@|Ad@`Ad@r@p@r@dA|@pArAZj@dAzBZh@Rf@^j@f@l@x@`@VFN?RFVC\\@`@I\\@n@Ol@Bz@MJBj@?ZLVBn@ZvF|JlCnA\\Jr@JZHfAf@b@VPFVVXd@f@b@R^Nb@V^P`@LJ^l@f@l@Vd@dAhAh@b@PRNJbAl@RFTBl@@`@GfAq@l@s@hAuB^_Az@gCXiBBi@AKCL@j@Gv@U|@Wv@CPU`@CNqAjCkA~AqAt@_@F_@EWGk@Um@a@aAaASOq@w@cHuJSQ{As@oAYaC{@q@][We@Ui@e@e@g@MSWoAGk@Qq@KWS]]Yo@Qi@IaENq@JMAWBg@?]Ec@Om@Yc@c@OM]u@KMK]G?MFIAiLeBy@m@i@[g@UiBoAUGBDKp@[h@YTGLu@zCc@bAMh@Yr@YjAD^JLdDxBLPAHW~@E^KVm@vCO`@OZuAzDq@zAw@pCg@nAGTAN^\\"
       }
     ]
   }
