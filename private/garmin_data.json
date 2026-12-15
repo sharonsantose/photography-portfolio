@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-15T12:33:01Z",
+  "fetched_at": "2026-12-15T22:45:06Z",
   "today": "2026-12-15",
   "stats": {
-    "steps": 15,
+    "steps": 53,
     "step_goal": 15000,
     "resting_hr": 54,
     "active_calories": 0.0,
@@ -691,7 +691,7 @@
       "goal": 15000
     },
     "2026-12-15": {
-      "steps": 15,
+      "steps": 53,
       "goal": 15000
     }
   },
