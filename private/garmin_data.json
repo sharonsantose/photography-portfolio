@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-16T14:00:33Z",
+  "fetched_at": "2026-12-16T22:59:06Z",
   "today": "2026-12-16",
   "stats": {
-    "steps": 84,
+    "steps": 2651,
     "step_goal": 15000,
-    "resting_hr": 42,
-    "active_calories": 0.0,
+    "resting_hr": 41,
+    "active_calories": 49.0,
     "sleep_hours": 6.1,
     "sleep_score": 75
   },
@@ -695,7 +695,7 @@
       "goal": 15000
     },
     "2026-12-16": {
-      "steps": 84,
+      "steps": 2651,
       "goal": 15000
     }
   },
