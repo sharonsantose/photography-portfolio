@@ -835,6 +835,11 @@
       "garmin_calories": true
     },
     "2026-12-20": {
+      "garmin_steps": true,
+      "garmin_calories": true,
+      "strava": true
+    },
+    "2026-12-21": {
       "garmin_steps": false,
       "garmin_calories": false
     }
