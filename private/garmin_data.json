@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-22T09:54:37Z",
+  "fetched_at": "2026-12-22T21:21:05Z",
   "today": "2026-12-22",
   "stats": {
-    "steps": 15,
+    "steps": 7178,
     "step_goal": 15000,
-    "resting_hr": 45,
-    "active_calories": 0.0,
-    "sleep_hours": 7.5,
-    "sleep_score": 85
+    "resting_hr": 41,
+    "active_calories": 195.0,
+    "sleep_hours": 6.3,
+    "sleep_score": 78
   },
   "steps_history": {
     "2026-06-28": {
@@ -719,7 +719,7 @@
       "goal": 15000
     },
     "2026-12-22": {
-      "steps": 15,
+      "steps": 7178,
       "goal": 15000
     }
   },
@@ -1429,8 +1429,8 @@
       "hours": 8.9
     },
     "2026-12-22": {
-      "score": 80,
-      "hours": 7.5
+      "score": 78,
+      "hours": 6.3
     }
   },
   "activities_by_date": {
