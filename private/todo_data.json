@@ -854,6 +854,10 @@
     "2026-12-24": {
       "garmin_steps": false,
       "garmin_calories": false
+    },
+    "2026-12-25": {
+      "garmin_steps": false,
+      "garmin_calories": false
     }
   },
   "commute": {},
