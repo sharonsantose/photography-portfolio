@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T20:58:37Z",
+  "fetched_at": "2026-12-25T21:02:44Z",
   "athlete_id": 197020850,
   "activities_by_date": {
     "2026-07-04": [
@@ -1394,6 +1394,22 @@
         "elev_ft": 82,
         "strava_id": 21414101218,
         "map_polyline": "mm|wFl|obMTg@Jg@X{@TuABq@AGHs@b@}@BI@YRu@Vg@XY^i@dL{YBAFDf@n@`CpBb@n@zAbDT^f@`A`@d@p@`@h@Pj@F|AA`@GlBKzAEhA^ZTZb@L`@N\\@b@HbApE`EhBp@^Pt@RdA`@lAp@|AzAVb@`@~@\\j@Zn@nAbBf@b@NRXTHJpA`AZNFBfGyCf@}@h@oAT}@\\_AT{ABoAGe@IQe@o@c@[k@Se@WiCkA[SkA}@][cA{ASk@G]G_A?e@NaAb@gATo@D_@@]Ce@Ms@i@mAYe@OO{@i@i@M]Sc@_@Y[Ye@OYe@}AWk@Ya@MO_@YkBy@SO]KOCa@@[DOFa@T}@\\WFQB_@?g@KYUqAoAa@k@c@{@w@sBSW_@SSCYBg@Le@AkK{De@YOQ[Sy@qAe@o@u@w@oAy@i@Wi\\vLARENIDSVMR]nB]z@MdDj@b@H@ZVvAv@BDEJ\\fAt@^^`@xBrAd@^VDPLTTXHJJBLBDp@^PDFF@HEVo@lBCDC?"
+      }
+    ],
+    "2026-12-25": [
+      {
+        "emoji": "\ud83c\udfc3",
+        "sport": "Run",
+        "name": "Afternoon Run",
+        "detail": "1.01 mi \u00b7 10m \u00b7 @ 10:45/mi \u00b7 \u2764\ufe0f 154 bpm \u00b7 \u2191 43ft \u00b7 cadence 177 spm",
+        "dist_mi": 1.01,
+        "duration_sec": 649,
+        "pace": "10:45/mi",
+        "hr_avg": 154,
+        "hr_max": 174,
+        "elev_ft": 43,
+        "strava_id": 21466711976,
+        "map_polyline": "}d_mFzmnwMKNEPAnAAXSl@[\\QJ[Fa@Ec@Ae@DUF_@PGHSj@dAtB`AtBDNrClF|C~EdCbDXa@x@_C`@sA|@_Ed@yAl@eBd@_B~BsG_AdC]dAa@fAIZQ`@a@tA_@~@EV]dASjAU|@Kl@Oh@gA|CQPELOPC?"
       }
     ]
   }
