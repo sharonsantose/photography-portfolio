@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-25T09:58:24Z",
+  "fetched_at": "2026-12-25T21:14:17Z",
   "today": "2026-12-25",
   "stats": {
-    "steps": null,
+    "steps": 2636,
     "step_goal": 15000,
     "resting_hr": null,
-    "active_calories": 0.0,
+    "active_calories": 146.0,
     "sleep_hours": 7.5,
     "sleep_score": 85
   },
@@ -731,7 +731,7 @@
       "goal": 15000
     },
     "2026-12-25": {
-      "steps": null,
+      "steps": 2636,
       "goal": 15000
     }
   },
@@ -2242,6 +2242,15 @@
         "distance_mi": 2.63,
         "duration_min": 28.3,
         "calories": 316.0
+      }
+    ],
+    "2026-12-25": [
+      {
+        "name": "Loudoun County Running",
+        "type": "running",
+        "distance_mi": 1.01,
+        "duration_min": 10.8,
+        "calories": 120.0
       }
     ]
   }
