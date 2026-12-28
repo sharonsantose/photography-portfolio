@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-27T20:30:38Z",
-  "today": "2026-12-27",
+  "fetched_at": "2026-12-28T10:57:11Z",
+  "today": "2026-12-28",
   "stats": {
-    "steps": 233,
-    "step_goal": 15000,
-    "resting_hr": 47,
-    "active_calories": 1.0,
-    "sleep_hours": 6.9,
-    "sleep_score": 75
+    "steps": null,
+    "step_goal": null,
+    "resting_hr": null,
+    "active_calories": null,
+    "sleep_hours": 7.5,
+    "sleep_score": 85
   },
   "steps_history": {
     "2026-06-28": {
@@ -1381,7 +1381,7 @@
       "hours": 7.8
     },
     "2026-12-05": {
-      "score": 81,
+      "score": 82,
       "hours": 7.5
     },
     "2026-12-06": {
@@ -1393,7 +1393,7 @@
       "hours": 9.2
     },
     "2026-12-08": {
-      "score": 85,
+      "score": 86,
       "hours": 7.5
     },
     "2026-12-09": {
@@ -1405,7 +1405,7 @@
       "hours": 7.3
     },
     "2026-12-11": {
-      "score": 82,
+      "score": 83,
       "hours": 7.5
     },
     "2026-12-12": {
@@ -1429,7 +1429,7 @@
       "hours": 6.1
     },
     "2026-12-17": {
-      "score": 83,
+      "score": 84,
       "hours": 7.5
     },
     "2026-12-18": {
@@ -1461,7 +1461,7 @@
       "hours": 9.9
     },
     "2026-12-25": {
-      "score": 82,
+      "score": 83,
       "hours": 7.5
     },
     "2026-12-26": {
@@ -1471,6 +1471,10 @@
     "2026-12-27": {
       "score": 75,
       "hours": 6.9
+    },
+    "2026-12-28": {
+      "score": 80,
+      "hours": 7.5
     }
   },
   "activities_by_date": {
