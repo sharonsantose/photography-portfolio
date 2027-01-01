@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T21:40:41Z",
+  "fetched_at": "2027-01-01T21:55:21Z",
   "athlete_id": 197020850,
   "activities_by_date": {
     "2026-07-04": [
@@ -1410,6 +1410,22 @@
         "elev_ft": 43,
         "strava_id": 21466711976,
         "map_polyline": "}d_mFzmnwMKNEPAnAAXSl@[\\QJ[Fa@Ec@Ae@DUF_@PGHSj@dAtB`AtBDNrClF|C~EdCbDXa@x@_C`@sA|@_Ed@yAl@eBd@_B~BsG_AdC]dAa@fAIZQ`@a@tA_@~@EV]dASjAU|@Kl@Oh@gA|CQPELOPC?"
+      }
+    ],
+    "2027-01-01": [
+      {
+        "emoji": "\ud83c\udfc3",
+        "sport": "Run",
+        "name": "Afternoon Run",
+        "detail": "2.00 mi \u00b7 25m \u00b7 @ 12:35/mi \u00b7 \u2764\ufe0f 158 bpm \u00b7 \u2191 79ft \u00b7 cadence 172 spm",
+        "dist_mi": 2.0,
+        "duration_sec": 1515,
+        "pace": "12:35/mi",
+        "hr_avg": 158,
+        "hr_max": 178,
+        "elev_ft": 79,
+        "strava_id": 21548827568,
+        "map_polyline": "}z~lFbqowMN[FWj@cBH]?OPw@f@sBV_Az@_C^qAz@iCb@_Ah@aBfAaCzC{FX_@l@iAjAeBPW\\]n@_AJKf@q@\\]hAqAXW|@aAtCiCRYNGj@o@`@]HMf@c@PWRKXULQXSLQhCaC~@aAbAy@|@cAl@i@aLnKaAbAs@l@oApAgB~Ac@d@]XsApAuC`DiA`Bs@t@iAdBMTSV]p@[`@a@z@oAzBcCpFoAnDOn@a@z@WdAO\\Wz@GJW~@aArEe@pAEPWr@Uf@]f@C?II_@q@o@aASk@uBiDm@iA"
       }
     ]
   }

@@ -867,6 +867,9 @@
     "2026-12-27": {
       "garmin_steps": false,
       "garmin_calories": false
+    },
+    "2027-01-01": {
+      "strava": true
     }
   },
   "commute": {},
