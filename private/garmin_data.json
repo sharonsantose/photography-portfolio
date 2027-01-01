@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2027-01-01T10:46:42Z",
+  "fetched_at": "2027-01-01T22:04:16Z",
   "today": "2027-01-01",
   "stats": {
-    "steps": null,
-    "step_goal": null,
-    "resting_hr": null,
-    "active_calories": null,
-    "sleep_hours": 7.5,
-    "sleep_score": 85
+    "steps": 7760,
+    "step_goal": 15000,
+    "resting_hr": 44,
+    "active_calories": 323.0,
+    "sleep_hours": 8.1,
+    "sleep_score": 88
   },
   "steps_history": {
     "2026-06-28": {
@@ -739,7 +739,27 @@
       "goal": 15000
     },
     "2026-12-27": {
-      "steps": 233,
+      "steps": 3058,
+      "goal": 15000
+    },
+    "2026-12-28": {
+      "steps": 2026,
+      "goal": 15000
+    },
+    "2026-12-29": {
+      "steps": 2382,
+      "goal": 15000
+    },
+    "2026-12-30": {
+      "steps": 2682,
+      "goal": 15000
+    },
+    "2026-12-31": {
+      "steps": 3058,
+      "goal": 15000
+    },
+    "2027-01-01": {
+      "steps": 7760,
       "goal": 15000
     }
   },
@@ -1473,24 +1493,24 @@
       "hours": 6.9
     },
     "2026-12-28": {
-      "score": 84,
-      "hours": 7.5
+      "score": 96,
+      "hours": 9.6
     },
     "2026-12-29": {
-      "score": 83,
-      "hours": 7.5
+      "score": 90,
+      "hours": 9.5
     },
     "2026-12-30": {
-      "score": 82,
+      "score": 91,
       "hours": 7.5
     },
     "2026-12-31": {
-      "score": 81,
-      "hours": 7.5
+      "score": 84,
+      "hours": 7.1
     },
     "2027-01-01": {
-      "score": 80,
-      "hours": 7.5
+      "score": 88,
+      "hours": 8.1
     }
   },
   "activities_by_date": {
@@ -2287,6 +2307,15 @@
         "distance_mi": 1.01,
         "duration_min": 10.8,
         "calories": 120.0
+      }
+    ],
+    "2027-01-01": [
+      {
+        "name": "Loudoun County Running",
+        "type": "running",
+        "distance_mi": 2.0,
+        "duration_min": 25.3,
+        "calories": 246.0
       }
     ]
   }
